@@ -1,0 +1,15 @@
+{
+  "files": {
+    "v2/PREREGISTRATION_AMENDMENT_v2.1.md": "e83db8359d3ce73093e850f8e67572226bd899f31577c4018c189cba8f7b0b74",
+    "v2/PREREGISTRATION_v2.md": "2a47417b3ac34775937bbe13aa2db051a2502df004dc1bc87804da316678ac41",
+    "v2/configs/datasets_manifest_v2.json": "1433773b01bb01e8ae6172dc37ba44a8d26c3169142833ad04ea975299160650",
+    "v2/configs/protocol_v2.json": "3653b08ab70122642d6622c313d76e924c268b4ea0bba2d52575814c531acfaf",
+    "v2/outbound_v2/arms.py": "13668cd3e81322fda415c819a46b78a7b304e945b5c6b3b18b568397c8f61854",
+    "v2/outbound_v2/data.py": "e7f147e3b86d3c4267412c2224997fc7c2cc2007d7e53768f926102634580128",
+    "v2/results/sealed/per_case_records.csv.gz": "081939656e7187ae44e6b8c1faf4a28046e9c89a2aaa76e513b68700f56c3772",
+    "v2/verifier/verify_v2.py": "2f0966fda7332f9855d07a9ac2815edc3f086751cc1f7f5b3ecb465d2a549a0c"
+  },
+  "schema_version": "2.0.0",
+  "sealed_commit": "fbad5b77b6f670eb386c62f398f9c35e930c3857",
+  "sealed_tag": "v2-amendment-v2.1"
+}
