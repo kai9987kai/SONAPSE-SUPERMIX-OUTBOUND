@@ -1,0 +1,964 @@
+{
+  "phase": "1_2_controls_and_ceilings_validation",
+  "elapsed_s": 98.15,
+  "syn_bytes": {},
+  "syn_results": {},
+  "real_bytes": {
+    "adult": {
+      "guarded": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "local": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper_recovery": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 36,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 211,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "greedy_ig": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "byte_matched_conv": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "random": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 8,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 183,
+        "cap_bytes": 1024,
+        "within_cap": true
+      }
+    },
+    "heart_disease": {
+      "guarded": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "local": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper_recovery": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 39,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 194,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "greedy_ig": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "byte_matched_conv": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "random": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 8,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 163,
+        "cap_bytes": 1024,
+        "within_cap": true
+      }
+    }
+  },
+  "real_results": {
+    "adult": {
+      "C_nominal": {
+        "guarded": {
+          "n": 6513,
+          "acc_pp": 71.979,
+          "mean_q": 1.457,
+          "mean_cost": 1.457,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 6513,
+          "acc_pp": 80.439,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 6513,
+          "acc_pp": 74.39,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 6513,
+          "acc_pp": 74.39,
+          "mean_q": 2.615,
+          "mean_cost": 2.615,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 6513,
+          "acc_pp": 75.296,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 6513,
+          "acc_pp": 76.048,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 6513,
+          "acc_pp": 78.336,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 6513,
+          "acc_pp": 99.555,
+          "mean_q": 2.996,
+          "mean_cost": 2.996,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 6513,
+          "acc_pp": 80.439,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 6513,
+          "acc_pp": 85.245,
+          "mean_q": 11.869,
+          "mean_cost": 11.869,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_cost_skewed": {
+        "guarded": {
+          "n": 6513,
+          "acc_pp": 81.944,
+          "mean_q": 1.457,
+          "mean_cost": 2.457,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 6513,
+          "acc_pp": 80.132,
+          "mean_q": 2.914,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 6513,
+          "acc_pp": 81.944,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 6513,
+          "acc_pp": 81.944,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 6513,
+          "acc_pp": 82.911,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 6513,
+          "acc_pp": 81.944,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 6513,
+          "acc_pp": 77.599,
+          "mean_q": 2.544,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 6513,
+          "acc_pp": 99.109,
+          "mean_q": 2.408,
+          "mean_cost": 2.995,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 6513,
+          "acc_pp": 80.27,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 6513,
+          "acc_pp": 85.245,
+          "mean_q": 11.869,
+          "mean_cost": 14.869,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_missing_high": {
+        "guarded": {
+          "n": 6513,
+          "acc_pp": 75.679,
+          "mean_q": 1.794,
+          "mean_cost": 1.794,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 6513,
+          "acc_pp": 79.902,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 6513,
+          "acc_pp": 75.664,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 6513,
+          "acc_pp": 77.768,
+          "mean_q": 2.948,
+          "mean_cost": 2.948,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 6513,
+          "acc_pp": 76.401,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 6513,
+          "acc_pp": 75.772,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 6513,
+          "acc_pp": 77.522,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 6513,
+          "acc_pp": 96.76,
+          "mean_q": 2.953,
+          "mean_cost": 2.953,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 6513,
+          "acc_pp": 79.871,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 6513,
+          "acc_pp": 85.245,
+          "mean_q": 11.869,
+          "mean_cost": 11.869,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_untrusted_noisy": {
+        "guarded": {
+          "n": 6513,
+          "acc_pp": 73.223,
+          "mean_q": 1.291,
+          "mean_cost": 1.291,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 6513,
+          "acc_pp": 73.33,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 6513,
+          "acc_pp": 73.96,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 6513,
+          "acc_pp": 75.511,
+          "mean_q": 2.946,
+          "mean_cost": 2.946,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 6513,
+          "acc_pp": 73.238,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 6513,
+          "acc_pp": 74.543,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 6513,
+          "acc_pp": 74.037,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 6513,
+          "acc_pp": 95.532,
+          "mean_q": 2.945,
+          "mean_cost": 2.945,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 6513,
+          "acc_pp": 79.41,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 6513,
+          "acc_pp": 85.245,
+          "mean_q": 11.869,
+          "mean_cost": 11.869,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_compound_shift": {
+        "guarded": {
+          "n": 6513,
+          "acc_pp": 74.896,
+          "mean_q": 1.655,
+          "mean_cost": 2.655,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 6513,
+          "acc_pp": 72.501,
+          "mean_q": 2.823,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 6513,
+          "acc_pp": 74.896,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 6513,
+          "acc_pp": 77.031,
+          "mean_q": 2.512,
+          "mean_cost": 2.993,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 6513,
+          "acc_pp": 74.39,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 6513,
+          "acc_pp": 74.896,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 6513,
+          "acc_pp": 74.528,
+          "mean_q": 2.544,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 6513,
+          "acc_pp": 92.077,
+          "mean_q": 2.599,
+          "mean_cost": 2.843,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 6513,
+          "acc_pp": 79.441,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 6513,
+          "acc_pp": 85.245,
+          "mean_q": 11.869,
+          "mean_cost": 14.869,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      }
+    },
+    "heart_disease": {
+      "C_nominal": {
+        "guarded": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 2.0,
+          "mean_cost": 2.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 200,
+          "acc_pp": 62.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 200,
+          "acc_pp": 52.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 200,
+          "acc_pp": 100.0,
+          "mean_q": 2.955,
+          "mean_cost": 2.955,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 200,
+          "acc_pp": 69.0,
+          "mean_q": 9.51,
+          "mean_cost": 9.51,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_cost_skewed": {
+        "guarded": {
+          "n": 200,
+          "acc_pp": 67.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 200,
+          "acc_pp": 67.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 200,
+          "acc_pp": 67.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 200,
+          "acc_pp": 67.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 200,
+          "acc_pp": 67.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 200,
+          "acc_pp": 59.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 200,
+          "acc_pp": 55.5,
+          "mean_q": 2.59,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 200,
+          "acc_pp": 100.0,
+          "mean_q": 2.8,
+          "mean_cost": 2.985,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 200,
+          "acc_pp": 67.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 200,
+          "acc_pp": 69.0,
+          "mean_q": 9.51,
+          "mean_cost": 10.69,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_missing_high": {
+        "guarded": {
+          "n": 200,
+          "acc_pp": 27.0,
+          "mean_q": 2.0,
+          "mean_cost": 2.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 200,
+          "acc_pp": 27.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 200,
+          "acc_pp": 27.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 200,
+          "acc_pp": 64.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 200,
+          "acc_pp": 27.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 200,
+          "acc_pp": 25.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 200,
+          "acc_pp": 50.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 200,
+          "acc_pp": 99.0,
+          "mean_q": 2.78,
+          "mean_cost": 2.78,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 200,
+          "acc_pp": 65.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 200,
+          "acc_pp": 69.0,
+          "mean_q": 9.51,
+          "mean_cost": 9.51,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_untrusted_noisy": {
+        "guarded": {
+          "n": 200,
+          "acc_pp": 45.0,
+          "mean_q": 2.0,
+          "mean_cost": 2.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 200,
+          "acc_pp": 47.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 200,
+          "acc_pp": 44.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 200,
+          "acc_pp": 66.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 200,
+          "acc_pp": 44.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 200,
+          "acc_pp": 42.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 200,
+          "acc_pp": 57.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 200,
+          "acc_pp": 99.0,
+          "mean_q": 2.765,
+          "mean_cost": 2.765,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 200,
+          "acc_pp": 69.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 200,
+          "acc_pp": 69.0,
+          "mean_q": 9.51,
+          "mean_cost": 9.51,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      },
+      "C_compound_shift": {
+        "guarded": {
+          "n": 200,
+          "acc_pp": 45.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "local": {
+          "n": 200,
+          "acc_pp": 47.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper": {
+          "n": 200,
+          "acc_pp": 45.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "mapper_recovery": {
+          "n": 200,
+          "acc_pp": 66.0,
+          "mean_q": 2.98,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "greedy_ig": {
+          "n": 200,
+          "acc_pp": 45.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "byte_matched_conv": {
+          "n": 200,
+          "acc_pp": 54.5,
+          "mean_q": 2.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "random": {
+          "n": 200,
+          "acc_pp": 54.0,
+          "mean_q": 2.59,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_hindsight": {
+          "n": 200,
+          "acc_pp": 98.0,
+          "mean_q": 2.64,
+          "mean_cost": 2.66,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_native": {
+          "n": 200,
+          "acc_pp": 51.5,
+          "mean_q": 3.0,
+          "mean_cost": 3.0,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        },
+        "ceiling_full_info": {
+          "n": 200,
+          "acc_pp": 69.0,
+          "mean_q": 9.51,
+          "mean_cost": 10.69,
+          "trigger_reach": 1.0,
+          "fallback_rate": 0.0
+        }
+      }
+    }
+  }
+}
