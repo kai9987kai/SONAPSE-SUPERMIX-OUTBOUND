@@ -13,7 +13,7 @@
     "min_gain_vs_greedy_ig_pp": 2.0,
     "min_shuffled_drop_fraction": 0.50
   },
-  "primary_dataset": "bank_marketing",
+  "primary_dataset": "online_shoppers",
   "secondary_dataset": "wine_quality",
   "primary_budget": 3,
   "budgets": [1, 2, 3, 4, 6],

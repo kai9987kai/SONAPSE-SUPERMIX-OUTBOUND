@@ -43,6 +43,29 @@
       ],
       "target": "quality >= 6 (1) vs < 6 (0)",
       "split_rule": "Cross-cultivar domain shift: train = 80% stratified white wine (seed 42, N=3918), val = 20% stratified white wine (N=980), sealed_test = 100% red wine (N=1599)."
+    },
+    "online_shoppers": {
+      "name": "Online Shoppers Purchasing Intention (UCI ID 468)",
+      "uci_id": 468,
+      "doi": "10.24432/C5F88Q",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+        "filename": "online_shoppers.zip",
+        "bytes": 1072219,
+        "sha256": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14"
+      },
+      "rows": 12330,
+      "dropped_columns": ["Month"],
+      "retained_features": [
+        "Administrative", "Administrative_Duration", "Informational", "Informational_Duration",
+        "ProductRelated", "ProductRelated_Duration", "BounceRates", "ExitRates",
+        "PageValues", "SpecialDay", "OperatingSystems", "Browser", "Region",
+        "TrafficType", "VisitorType", "Weekend"
+      ],
+      "target": "Revenue == 'TRUE' (1) vs 'FALSE' (0)",
+      "split_rule": "Chronological monthly temporal split: train = Feb, Mar, May, June, Jul (N=6175); val = Aug, Sep, Oct (N=1430); sealed_test = Nov, Dec (N=4725). Month dropped as feature to prevent shortcut leakage."
     }
   }
 }
