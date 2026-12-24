@@ -1,0 +1,159 @@
+{
+  "protocol_version": "1.0.0",
+  "project_name": "SONAPSE-SUPERMIX-OUTBOUND",
+  "prereg_tag": "phase0-prereg-v1.0",
+  "byte_cap": 1024,
+  "planning_caps": {
+    "max_offline_plan_time_s_per_arm_family": 30.0,
+    "max_offline_peak_mem_mb": 512.0,
+    "max_offline_search_evals_per_arm_family": 250000
+  },
+  "bootstrap": {
+    "n_resamples": 10000,
+    "alpha": 0.05,
+    "seed": 20261224
+  },
+  "bars": {
+    "h1_min_mean_gain_pp": 2.0,
+    "h1_max_regime_loss_pp": -0.5,
+    "h2_min_mean_gain_pp": 2.0,
+    "h2_max_budget_loss_pp": -0.5,
+    "h3_min_retention_ratio": 0.80,
+    "h4_min_gain_drop_fraction": 0.50,
+    "h6_max_replication_minutes": 30.0
+  },
+  "seeds": {
+    "train_synthetic": 1,
+    "val_synthetic": [201, 202, 203, 204, 205],
+    "sealed_synthetic": [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008],
+    "family_c_split_seed": 42,
+    "family_c_eval_seeds": [3001, 3002, 3003]
+  },
+  "sample_sizes": {
+    "train_synthetic_jobs": 4000,
+    "val_synthetic_jobs_per_seed": 800,
+    "sealed_synthetic_jobs_per_seed": 1000
+  },
+  "synthetic_task": {
+    "n_latent_bits": 4,
+    "n_classes": 4,
+    "n_slots": 8,
+    "p_z3_mode1": 0.35,
+    "nominal_eps_direct": 0.03,
+    "nominal_eps_parity": 0.03,
+    "nominal_insp_rate": 0.98,
+    "nominal_pre_err_clean": 0.03,
+    "nominal_pre_err_ambig": 0.40,
+    "nominal_ambig_prob": 0.25,
+    "nominal_draft_err": 0.15,
+    "family_a_regimes": [
+      {"name": "A_nominal_B2", "budget": 2, "primary": true},
+      {"name": "A_nominal_B1", "budget": 1, "primary": false}
+    ],
+    "family_b_primary_regimes": [
+      "B_retry_stale",
+      "B_retry_fresh_noisy",
+      "B_parity_removed",
+      "B_parity_inverted",
+      "B_insp_50",
+      "B_insp_25",
+      "B_insp_0",
+      "B_cost_skewed",
+      "B_permuted_slots",
+      "B_untrusted_high",
+      "B_compound_A",
+      "B_compound_B"
+    ],
+    "family_b_budgets": {
+      "B_retry_stale": 2,
+      "B_retry_fresh_noisy": 2,
+      "B_parity_removed": 2,
+      "B_parity_inverted": 2,
+      "B_insp_50": 2,
+      "B_insp_25": 2,
+      "B_insp_0": 2,
+      "B_cost_skewed": 3,
+      "B_permuted_slots": 2,
+      "B_untrusted_high": 2,
+      "B_compound_A": 2,
+      "B_compound_B": 3
+    }
+  },
+  "family_c": {
+    "datasets": ["adult", "heart_disease"],
+    "primary_dataset": "adult",
+    "primary_budget": 3,
+    "budgets": [1, 2, 3, 4, 6],
+    "regimes": [
+      "C_nominal",
+      "C_cost_skewed",
+      "C_missing_high",
+      "C_untrusted_noisy",
+      "C_compound_shift"
+    ],
+    "primary_eval_regime": "C_compound_shift",
+    "primary_regimes": [
+      "C_cost_skewed",
+      "C_missing_high",
+      "C_untrusted_noisy",
+      "C_compound_shift"
+    ],
+    "notes": "Adult uses official adult.test as sealed test (questioning shift only, no relabelling). Heart Disease uses hospital-site-disjoint split (train=Cleveland, val=VA, test=Hungarian+Switzerland) plus questioning shift."
+  },
+  "arms": [
+    "outbound",
+    "guarded",
+    "local",
+    "mapper",
+    "mapper_recovery",
+    "greedy_ig",
+    "byte_matched_conv",
+    "random",
+    "shuffled_posterior",
+    "shuffled_typing",
+    "shuffled_labels",
+    "ceiling_hindsight",
+    "ceiling_native",
+    "ceiling_full_info",
+    "abl_no_posterior",
+    "abl_no_trust",
+    "abl_no_coverage",
+    "abl_no_fallback"
+  ],
+  "byte_capped_arms": [
+    "outbound",
+    "byte_matched_conv",
+    "shuffled_posterior",
+    "shuffled_typing",
+    "shuffled_labels",
+    "abl_no_posterior",
+    "abl_no_trust",
+    "abl_no_coverage",
+    "abl_no_fallback"
+  ],
+  "non_ceiling_controls": [
+    "guarded",
+    "local",
+    "mapper",
+    "mapper_recovery",
+    "greedy_ig",
+    "byte_matched_conv",
+    "random"
+  ],
+  "shuffled_controls": [
+    "shuffled_posterior",
+    "shuffled_typing",
+    "shuffled_labels"
+  ],
+  "ceilings": [
+    "ceiling_hindsight",
+    "ceiling_native",
+    "ceiling_full_info"
+  ],
+  "ablations": [
+    "abl_no_posterior",
+    "abl_no_trust",
+    "abl_no_coverage",
+    "abl_no_fallback"
+  ]
+}

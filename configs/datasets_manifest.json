@@ -1,0 +1,101 @@
+{
+  "datasets": {
+    "adult": {
+      "name": "Adult Census Income (UCI ID 2)",
+      "uci_id": 2,
+      "doi": "10.24432/C5XW20",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/2/adult",
+      "files": {
+        "adult.data": {
+          "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data",
+          "bytes": 3974305,
+          "sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+          "rows": 32561
+        },
+        "adult.test": {
+          "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.test",
+          "bytes": 2003153,
+          "sha256": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05",
+          "rows": 16281,
+          "header_lines": 1
+        }
+      },
+      "target": "income (>50K = 1, <=50K = 0)",
+      "dropped_columns": ["fnlwgt", "education"],
+      "retained_features": [
+        "age",
+        "workclass",
+        "education_num",
+        "marital_status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week",
+        "native_country"
+      ],
+      "split_rule": "Stratified 80/20 split of adult.data with seed 42 into train/val; official adult.test held out strictly as sealed test. Shift introduced solely via the questioning process (zero relabelling)."
+    },
+    "heart_disease": {
+      "name": "Heart Disease (UCI ID 45, 4-hospital cohort)",
+      "uci_id": 45,
+      "doi": "10.24432/C52P4X",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+      "principal_investigators": [
+        "Andras Janosi, M.D. (Hungarian Institute of Cardiology, Budapest)",
+        "William Steinbrunn, M.D. (University Hospital, Zurich, Switzerland)",
+        "Matthias Pfisterer, M.D. (University Hospital, Basel, Switzerland)",
+        "Robert Detrano, M.D., Ph.D. (V.A. Medical Center, Long Beach and Cleveland Clinic Foundation)"
+      ],
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
+        "filename": "heart_disease.zip",
+        "bytes": 128894,
+        "sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc"
+      },
+      "extracted_files": {
+        "processed.cleveland.data": {
+          "rows": 303,
+          "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+          "split": "train"
+        },
+        "processed.va.data": {
+          "rows": 200,
+          "sha256": "e7c93d8d0d2acdadfa4c5e8de768e2191e7f618b952e29623f1f0d5949ff6b8f",
+          "split": "val"
+        },
+        "processed.hungarian.data": {
+          "rows": 294,
+          "sha256": "d1ad108f785768cd3d7e82dc522e6f5a61eea93cccfb3a46ee8076f73fc3d796",
+          "split": "sealed_test"
+        },
+        "processed.switzerland.data": {
+          "rows": 123,
+          "sha256": "834a405ccf5b66ab4056bb77794adc8df0b7125186454c0a1d002d33c6c3b314",
+          "split": "sealed_test"
+        }
+      },
+      "target": "num > 0 (binary presence of heart disease)",
+      "features": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "split_rule": "Hospital-site-disjoint split: train = Cleveland (303), val = VA Long Beach (200), sealed_test = Hungarian (294) + Switzerland (123) = 417."
+    }
+  }
+}
