@@ -9,6 +9,7 @@ dist/
 build/
 # Raw downloaded datasets are fetched and SHA-256 verified by scripts/download_datasets.py
 data/raw/
+v2/data/raw/
 # Large temporary caches
 *.tmp
 .DS_Store

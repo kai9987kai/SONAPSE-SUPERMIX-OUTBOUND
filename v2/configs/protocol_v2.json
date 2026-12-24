@@ -1,0 +1,94 @@
+{
+  "protocol_version": "2.0.0",
+  "project_name": "SONAPSE-SUPERMIX-OUTBOUND-V2",
+  "prereg_tag": "v2-prereg-v1.0",
+  "byte_cap": 1024,
+  "bootstrap": {
+    "n_resamples": 10000,
+    "alpha": 0.05,
+    "seed": 20261225
+  },
+  "bars": {
+    "min_gain_vs_dropout_lr_mapper_pp": 2.0,
+    "min_gain_vs_greedy_ig_pp": 2.0,
+    "min_shuffled_drop_fraction": 0.50
+  },
+  "primary_dataset": "bank_marketing",
+  "secondary_dataset": "wine_quality",
+  "primary_budget": 3,
+  "budgets": [1, 2, 3, 4, 6],
+  "split_seed": 42,
+  "eval_seeds": [4001, 4002, 4003],
+  "regimes": [
+    "C_nominal",
+    "C_cost_skewed",
+    "C_missing_high",
+    "C_untrusted_noisy",
+    "C_untrusted_reliable",
+    "C_compound_shift"
+  ],
+  "primary_shifted_regimes": [
+    "C_cost_skewed",
+    "C_missing_high",
+    "C_untrusted_noisy",
+    "C_untrusted_reliable",
+    "C_compound_shift"
+  ],
+  "stochastic_regimes": [
+    "C_missing_high",
+    "C_untrusted_noisy",
+    "C_untrusted_reliable",
+    "C_compound_shift"
+  ],
+  "arms": [
+    "outbound_v2",
+    "dropout_lr_mapper",
+    "dropout_lr_mapper_recovery",
+    "greedy_ig",
+    "dropout_lr_greedy_ig",
+    "dropout_lr_local",
+    "dropout_lr_conv_impact",
+    "dropout_lr_random",
+    "shuffled_posterior",
+    "shuffled_typing",
+    "shuffled_labels",
+    "abl_no_posterior",
+    "abl_no_trust",
+    "abl_no_fallback",
+    "ceiling_full_info",
+    "ceiling_hindsight"
+  ],
+  "byte_capped_arms": [
+    "outbound_v2",
+    "dropout_lr_mapper",
+    "dropout_lr_mapper_recovery",
+    "greedy_ig",
+    "dropout_lr_greedy_ig",
+    "dropout_lr_local",
+    "dropout_lr_conv_impact",
+    "shuffled_posterior",
+    "shuffled_typing",
+    "shuffled_labels",
+    "abl_no_posterior",
+    "abl_no_trust",
+    "abl_no_fallback"
+  ],
+  "non_ceiling_controls": [
+    "dropout_lr_mapper",
+    "dropout_lr_mapper_recovery",
+    "greedy_ig",
+    "dropout_lr_greedy_ig",
+    "dropout_lr_local",
+    "dropout_lr_conv_impact",
+    "dropout_lr_random"
+  ],
+  "shuffled_controls": [
+    "shuffled_posterior",
+    "shuffled_typing",
+    "shuffled_labels"
+  ],
+  "ceilings": [
+    "ceiling_full_info",
+    "ceiling_hindsight"
+  ]
+}

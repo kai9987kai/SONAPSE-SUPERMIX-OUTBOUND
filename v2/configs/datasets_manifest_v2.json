@@ -1,0 +1,48 @@
+{
+  "datasets": {
+    "bank_marketing": {
+      "name": "Bank Marketing (UCI ID 222, bank-full.csv)",
+      "uci_id": 222,
+      "doi": "10.24432/C5K306",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+        "filename": "bank_marketing.zip",
+        "bytes": 1023843,
+        "sha256": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4"
+      },
+      "inner_path": "bank.zip::bank-full.csv",
+      "rows": 45211,
+      "dropped_columns": ["duration", "month", "day"],
+      "retained_features": [
+        "age", "job", "marital", "education", "default", "balance",
+        "housing", "loan", "contact", "campaign", "pdays", "previous", "poutcome"
+      ],
+      "target": "y == 'yes' (1) vs 'no' (0)",
+      "split_rule": "Chronological temporal split preserving file order (May 2008 - Nov 2010): train = [0:27126] (60%), val = [27126:36168] (20%, N=9042), sealed_test = [36168:45211] (20%, N=9043). Column 'duration' dropped to prevent outcome leakage; 'month' and 'day' dropped to prevent calendar shortcut leakage."
+    },
+    "wine_quality": {
+      "name": "Wine Quality (UCI ID 186, white + red)",
+      "uci_id": 186,
+      "doi": "10.24432/C56S3T",
+      "licence": "CC BY 4.0 (UCI Machine Learning Repository)",
+      "source_page": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+      "archive": {
+        "url": "https://archive.ics.uci.edu/static/public/186/wine+quality.zip",
+        "filename": "wine_quality.zip",
+        "bytes": 91353,
+        "sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4"
+      },
+      "white_rows": 4898,
+      "red_rows": 1599,
+      "retained_features": [
+        "fixed acidity", "volatile acidity", "citric acid", "residual sugar",
+        "chlorides", "free sulfur dioxide", "total sulfur dioxide", "density",
+        "pH", "sulphates", "alcohol"
+      ],
+      "target": "quality >= 6 (1) vs < 6 (0)",
+      "split_rule": "Cross-cultivar domain shift: train = 80% stratified white wine (seed 42, N=3918), val = 20% stratified white wine (N=980), sealed_test = 100% red wine (N=1599)."
+    }
+  }
+}
