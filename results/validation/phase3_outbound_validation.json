@@ -1,0 +1,3502 @@
+{
+  "elapsed_s": 694.51,
+  "syn_bytes": {
+    "outbound": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "shuffled_posterior": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "shuffled_typing": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "shuffled_labels": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "abl_no_posterior": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "abl_no_trust": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "abl_no_coverage": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "abl_no_fallback": {
+      "params_bytes": 17,
+      "tables_bytes": 108,
+      "mutable_state_bytes": 258,
+      "per_case_scratch_bytes": 32,
+      "total_deployed_bytes": 415,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "guarded": {
+      "params_bytes": 12,
+      "tables_bytes": 128,
+      "mutable_state_bytes": 0,
+      "per_case_scratch_bytes": 16,
+      "total_deployed_bytes": 156,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "local": {
+      "params_bytes": 12,
+      "tables_bytes": 128,
+      "mutable_state_bytes": 0,
+      "per_case_scratch_bytes": 16,
+      "total_deployed_bytes": 156,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "mapper": {
+      "params_bytes": 12,
+      "tables_bytes": 128,
+      "mutable_state_bytes": 0,
+      "per_case_scratch_bytes": 16,
+      "total_deployed_bytes": 156,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "mapper_recovery": {
+      "params_bytes": 4,
+      "tables_bytes": 128,
+      "mutable_state_bytes": 32,
+      "per_case_scratch_bytes": 16,
+      "total_deployed_bytes": 180,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "greedy_ig": {
+      "params_bytes": 12,
+      "tables_bytes": 128,
+      "mutable_state_bytes": 0,
+      "per_case_scratch_bytes": 16,
+      "total_deployed_bytes": 156,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "byte_matched_conv": {
+      "params_bytes": 292,
+      "tables_bytes": 0,
+      "mutable_state_bytes": 0,
+      "per_case_scratch_bytes": 22,
+      "total_deployed_bytes": 314,
+      "cap_bytes": 1024,
+      "within_cap": true
+    },
+    "random": {
+      "params_bytes": 1,
+      "tables_bytes": 128,
+      "mutable_state_bytes": 8,
+      "per_case_scratch_bytes": 16,
+      "total_deployed_bytes": 153,
+      "cap_bytes": 1024,
+      "within_cap": true
+    }
+  },
+  "syn_table": {
+    "A_nominal_B2": {
+      "outbound": {
+        "acc_pp": 92.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 87.35,
+        "fb": 0.021,
+        "trig": 0.979,
+        "mean_q": 1.442,
+        "mean_cost": 1.442
+      },
+      "local": {
+        "acc_pp": 88.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 85.25,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 88.225,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 88.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 87.575,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 67.3,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 24.175,
+        "fb": 0.003,
+        "trig": 1.0,
+        "mean_q": 1.998,
+        "mean_cost": 1.998
+      },
+      "shuffled_typing": {
+        "acc_pp": 75.925,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 5.425,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.65,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 92.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 92.725,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 90.525,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 80.225,
+        "fb": 0.0,
+        "trig": 0.979,
+        "mean_q": 1.442,
+        "mean_cost": 1.442
+      },
+      "abl_no_fallback": {
+        "acc_pp": 92.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "A_nominal_B1": {
+      "outbound": {
+        "acc_pp": 85.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "guarded": {
+        "acc_pp": 86.45,
+        "fb": 0.015,
+        "trig": 0.985,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "local": {
+        "acc_pp": 86.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "mapper": {
+        "acc_pp": 83.525,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 79.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "greedy_ig": {
+        "acc_pp": 84.65,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 81.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "random": {
+        "acc_pp": 55.975,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 23.525,
+        "fb": 0.002,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "shuffled_typing": {
+        "acc_pp": 70.025,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 7.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 96.35,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "ceiling_native": {
+        "acc_pp": 86.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 86.4,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 79.925,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 85.85,
+        "fb": 0.0,
+        "trig": 0.985,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      },
+      "abl_no_fallback": {
+        "acc_pp": 85.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.0,
+        "mean_cost": 1.0
+      }
+    },
+    "B_retry_stale": {
+      "outbound": {
+        "acc_pp": 81.35,
+        "fb": 0.011,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 80.7,
+        "fb": 0.037,
+        "trig": 0.963,
+        "mean_q": 1.657,
+        "mean_cost": 1.657
+      },
+      "local": {
+        "acc_pp": 81.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 77.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 68.35,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 78.975,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 68.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 64.35,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 25.775,
+        "fb": 0.004,
+        "trig": 1.0,
+        "mean_q": 1.998,
+        "mean_cost": 1.998
+      },
+      "shuffled_typing": {
+        "acc_pp": 63.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 12.025,
+        "fb": 0.011,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 98.825,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 82.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.812,
+        "mean_cost": 1.812
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 79.95,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 75.075,
+        "fb": 0.003,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 74.475,
+        "fb": 0.014,
+        "trig": 0.963,
+        "mean_q": 1.657,
+        "mean_cost": 1.657
+      },
+      "abl_no_fallback": {
+        "acc_pp": 81.225,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_retry_fresh_noisy": {
+      "outbound": {
+        "acc_pp": 87.95,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 81.75,
+        "fb": 0.043,
+        "trig": 0.958,
+        "mean_q": 1.766,
+        "mean_cost": 1.766
+      },
+      "local": {
+        "acc_pp": 83.025,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 77.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 84.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 83.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 81.3,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 64.05,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 23.925,
+        "fb": 0.001,
+        "trig": 1.0,
+        "mean_q": 1.998,
+        "mean_cost": 1.998
+      },
+      "shuffled_typing": {
+        "acc_pp": 61.175,
+        "fb": 0.006,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 8.4,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.775,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 89.25,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 88.35,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 84.7,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 81.025,
+        "fb": 0.0,
+        "trig": 0.958,
+        "mean_q": 1.766,
+        "mean_cost": 1.766
+      },
+      "abl_no_fallback": {
+        "acc_pp": 87.95,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_parity_removed": {
+      "outbound": {
+        "acc_pp": 88.275,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 76.025,
+        "fb": 0.097,
+        "trig": 0.903,
+        "mean_q": 1.496,
+        "mean_cost": 1.496
+      },
+      "local": {
+        "acc_pp": 77.25,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 72.275,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 78.975,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 77.3,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 75.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 60.4,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 23.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.996,
+        "mean_cost": 1.996
+      },
+      "shuffled_typing": {
+        "acc_pp": 70.125,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 9.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 89.575,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 4.0,
+        "mean_cost": 4.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 78.65,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 84.425,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 75.425,
+        "fb": 0.0,
+        "trig": 0.903,
+        "mean_q": 1.496,
+        "mean_cost": 1.496
+      },
+      "abl_no_fallback": {
+        "acc_pp": 88.275,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_parity_inverted": {
+      "outbound": {
+        "acc_pp": 91.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 66.125,
+        "fb": 0.102,
+        "trig": 0.898,
+        "mean_q": 1.501,
+        "mean_cost": 1.501
+      },
+      "local": {
+        "acc_pp": 68.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 59.625,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 57.775,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 63.475,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 67.475,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 57.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 22.8,
+        "fb": 0.004,
+        "trig": 1.0,
+        "mean_q": 1.998,
+        "mean_cost": 1.998
+      },
+      "shuffled_typing": {
+        "acc_pp": 72.575,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 6.35,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.825,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 92.825,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 66.725,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 88.975,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 78.225,
+        "fb": 0.0,
+        "trig": 0.898,
+        "mean_q": 1.501,
+        "mean_cost": 1.501
+      },
+      "abl_no_fallback": {
+        "acc_pp": 91.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_insp_50": {
+      "outbound": {
+        "acc_pp": 85.65,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 77.375,
+        "fb": 0.483,
+        "trig": 0.516,
+        "mean_q": 1.705,
+        "mean_cost": 1.705
+      },
+      "local": {
+        "acc_pp": 84.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 82.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 84.725,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 84.525,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 83.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 58.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 24.775,
+        "fb": 0.006,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_typing": {
+        "acc_pp": 68.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 11.425,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.9,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 86.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 86.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 84.575,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 64.675,
+        "fb": 0.0,
+        "trig": 0.516,
+        "mean_q": 1.705,
+        "mean_cost": 1.705
+      },
+      "abl_no_fallback": {
+        "acc_pp": 85.65,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_insp_25": {
+      "outbound": {
+        "acc_pp": 81.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 70.025,
+        "fb": 0.746,
+        "trig": 0.255,
+        "mean_q": 1.866,
+        "mean_cost": 1.866
+      },
+      "local": {
+        "acc_pp": 80.775,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 79.7,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 80.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 80.825,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 80.725,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 53.575,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 24.425,
+        "fb": 0.006,
+        "trig": 1.0,
+        "mean_q": 1.999,
+        "mean_cost": 1.999
+      },
+      "shuffled_typing": {
+        "acc_pp": 61.55,
+        "fb": 0.006,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 15.9,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.825,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 82.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 82.175,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 80.325,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 55.875,
+        "fb": 0.0,
+        "trig": 0.255,
+        "mean_q": 1.866,
+        "mean_cost": 1.866
+      },
+      "abl_no_fallback": {
+        "acc_pp": 81.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_insp_0": {
+      "outbound": {
+        "acc_pp": 77.525,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 64.025,
+        "fb": 1.0,
+        "trig": 0.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "local": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 48.625,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 23.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_typing": {
+        "acc_pp": 58.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 18.75,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.775,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 78.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 77.525,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 48.075,
+        "fb": 0.0,
+        "trig": 0.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_fallback": {
+        "acc_pp": 77.525,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_cost_skewed": {
+      "outbound": {
+        "acc_pp": 75.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.766,
+        "mean_cost": 3.0
+      },
+      "guarded": {
+        "acc_pp": 63.425,
+        "fb": 0.598,
+        "trig": 0.402,
+        "mean_q": 1.183,
+        "mean_cost": 2.106
+      },
+      "local": {
+        "acc_pp": 75.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.741,
+        "mean_cost": 3.0
+      },
+      "mapper": {
+        "acc_pp": 77.3,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 77.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "greedy_ig": {
+        "acc_pp": 79.325,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.178,
+        "mean_cost": 3.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 62.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.077,
+        "mean_cost": 3.0
+      },
+      "random": {
+        "acc_pp": 57.4,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.386,
+        "mean_cost": 3.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 24.125,
+        "fb": 0.006,
+        "trig": 1.0,
+        "mean_q": 2.807,
+        "mean_cost": 2.999
+      },
+      "shuffled_typing": {
+        "acc_pp": 68.35,
+        "fb": 0.001,
+        "trig": 1.0,
+        "mean_q": 2.598,
+        "mean_cost": 3.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 13.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.766,
+        "mean_cost": 3.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.9,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.635,
+        "mean_cost": 3.0
+      },
+      "ceiling_native": {
+        "acc_pp": 81.725,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.322,
+        "mean_cost": 2.827
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 9.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 76.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.961,
+        "mean_cost": 3.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 76.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.925,
+        "mean_cost": 3.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 58.225,
+        "fb": 0.0,
+        "trig": 0.402,
+        "mean_q": 1.917,
+        "mean_cost": 2.607
+      },
+      "abl_no_fallback": {
+        "acc_pp": 75.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.766,
+        "mean_cost": 3.0
+      }
+    },
+    "B_permuted_slots": {
+      "outbound": {
+        "acc_pp": 83.975,
+        "fb": 0.001,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 37.625,
+        "fb": 0.19,
+        "trig": 0.81,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "local": {
+        "acc_pp": 37.675,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 37.025,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 37.55,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 38.425,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 36.05,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 25.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 24.825,
+        "fb": 0.015,
+        "trig": 1.0,
+        "mean_q": 1.999,
+        "mean_cost": 1.999
+      },
+      "shuffled_typing": {
+        "acc_pp": 29.1,
+        "fb": 0.001,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 8.95,
+        "fb": 0.001,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.75,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 90.925,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 1.878,
+        "mean_cost": 1.878
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 38.575,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 31.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 68.925,
+        "fb": 0.078,
+        "trig": 0.81,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_fallback": {
+        "acc_pp": 83.975,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_untrusted_high": {
+      "outbound": {
+        "acc_pp": 88.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 71.9,
+        "fb": 0.051,
+        "trig": 0.95,
+        "mean_q": 1.777,
+        "mean_cost": 1.777
+      },
+      "local": {
+        "acc_pp": 72.2,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 62.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 84.5,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 72.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 61.425,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 41.1,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 27.625,
+        "fb": 0.002,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_typing": {
+        "acc_pp": 42.625,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 7.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.725,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 89.025,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 81.25,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 78.375,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 82.025,
+        "fb": 0.0,
+        "trig": 0.95,
+        "mean_q": 1.777,
+        "mean_cost": 1.777
+      },
+      "abl_no_fallback": {
+        "acc_pp": 88.6,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_compound_A": {
+      "outbound": {
+        "acc_pp": 81.125,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "guarded": {
+        "acc_pp": 62.75,
+        "fb": 0.686,
+        "trig": 0.314,
+        "mean_q": 1.928,
+        "mean_cost": 1.928
+      },
+      "local": {
+        "acc_pp": 71.95,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper": {
+        "acc_pp": 67.475,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 73.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "greedy_ig": {
+        "acc_pp": 69.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 68.225,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "random": {
+        "acc_pp": 33.25,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 23.65,
+        "fb": 0.009,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_typing": {
+        "acc_pp": 39.025,
+        "fb": 0.001,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 15.425,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_native": {
+        "acc_pp": 82.35,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 6.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 70.85,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 77.45,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 58.675,
+        "fb": 0.0,
+        "trig": 0.314,
+        "mean_q": 1.928,
+        "mean_cost": 1.928
+      },
+      "abl_no_fallback": {
+        "acc_pp": 81.125,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 2.0
+      }
+    },
+    "B_compound_B": {
+      "outbound": {
+        "acc_pp": 63.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.989,
+        "mean_cost": 3.0
+      },
+      "guarded": {
+        "acc_pp": 47.8,
+        "fb": 1.0,
+        "trig": 0.0,
+        "mean_q": 1.0,
+        "mean_cost": 2.0
+      },
+      "local": {
+        "acc_pp": 16.4,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 3.0,
+        "mean_cost": 3.0
+      },
+      "mapper": {
+        "acc_pp": 71.675,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "mapper_recovery": {
+        "acc_pp": 71.675,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "greedy_ig": {
+        "acc_pp": 71.675,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "byte_matched_conv": {
+        "acc_pp": 48.925,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "random": {
+        "acc_pp": 35.625,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.386,
+        "mean_cost": 3.0
+      },
+      "shuffled_posterior": {
+        "acc_pp": 28.775,
+        "fb": 0.049,
+        "trig": 1.0,
+        "mean_q": 2.816,
+        "mean_cost": 3.0
+      },
+      "shuffled_typing": {
+        "acc_pp": 55.15,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.672,
+        "mean_cost": 3.0
+      },
+      "shuffled_labels": {
+        "acc_pp": 15.75,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.989,
+        "mean_cost": 3.0
+      },
+      "ceiling_hindsight": {
+        "acc_pp": 99.925,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.312,
+        "mean_cost": 2.999
+      },
+      "ceiling_native": {
+        "acc_pp": 71.675,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "ceiling_full_info": {
+        "acc_pp": 100.0,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 6.0,
+        "mean_cost": 9.0
+      },
+      "abl_no_posterior": {
+        "acc_pp": 16.225,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 3.0,
+        "mean_cost": 3.0
+      },
+      "abl_no_trust": {
+        "acc_pp": 68.475,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.989,
+        "mean_cost": 3.0
+      },
+      "abl_no_coverage": {
+        "acc_pp": 47.8,
+        "fb": 0.0,
+        "trig": 0.0,
+        "mean_q": 2.0,
+        "mean_cost": 3.0
+      },
+      "abl_no_fallback": {
+        "acc_pp": 63.8,
+        "fb": 0.0,
+        "trig": 1.0,
+        "mean_q": 2.989,
+        "mean_cost": 3.0
+      }
+    }
+  },
+  "syn_dup_pairs": [
+    [
+      "outbound",
+      "abl_no_fallback"
+    ]
+  ],
+  "real_bytes": {
+    "adult": {
+      "outbound": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "shuffled_posterior": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "shuffled_typing": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "shuffled_labels": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_posterior": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_trust": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_coverage": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_fallback": {
+        "params_bytes": 63,
+        "tables_bytes": 229,
+        "mutable_state_bytes": 54,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 370,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "guarded": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "local": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper_recovery": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 36,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 211,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "greedy_ig": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "byte_matched_conv": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 175,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "random": {
+        "params_bytes": 63,
+        "tables_bytes": 100,
+        "mutable_state_bytes": 8,
+        "per_case_scratch_bytes": 12,
+        "total_deployed_bytes": 183,
+        "cap_bytes": 1024,
+        "within_cap": true
+      }
+    },
+    "heart_disease": {
+      "outbound": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "shuffled_posterior": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "shuffled_typing": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "shuffled_labels": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_posterior": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_trust": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_coverage": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "abl_no_fallback": {
+        "params_bytes": 56,
+        "tables_bytes": 193,
+        "mutable_state_bytes": 58,
+        "per_case_scratch_bytes": 24,
+        "total_deployed_bytes": 331,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "guarded": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "local": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "mapper_recovery": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 39,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 194,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "greedy_ig": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "byte_matched_conv": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 0,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 155,
+        "cap_bytes": 1024,
+        "within_cap": true
+      },
+      "random": {
+        "params_bytes": 57,
+        "tables_bytes": 85,
+        "mutable_state_bytes": 8,
+        "per_case_scratch_bytes": 13,
+        "total_deployed_bytes": 163,
+        "cap_bytes": 1024,
+        "within_cap": true
+      }
+    }
+  },
+  "real_table": {
+    "adult": {
+      "C_nominal": {
+        "outbound": {
+          "acc_pp": 80.424,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 71.979,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.457,
+          "mean_cost": 1.457
+        },
+        "local": {
+          "acc_pp": 80.439,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 74.39,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 74.39,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.615,
+          "mean_cost": 2.615
+        },
+        "greedy_ig": {
+          "acc_pp": 75.296,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 76.048,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 78.336,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 80.485,
+          "fb": 0.002,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 78.428,
+          "fb": 0.085,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 75.925,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 99.555,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.996,
+          "mean_cost": 2.996
+        },
+        "ceiling_native": {
+          "acc_pp": 80.439,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 85.245,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 11.869,
+          "mean_cost": 11.869
+        },
+        "abl_no_posterior": {
+          "acc_pp": 80.454,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 80.424,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 79.61,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.082,
+          "mean_cost": 1.082
+        },
+        "abl_no_fallback": {
+          "acc_pp": 80.424,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        }
+      },
+      "C_cost_skewed": {
+        "outbound": {
+          "acc_pp": 80.286,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.961,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 81.944,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.457,
+          "mean_cost": 2.457
+        },
+        "local": {
+          "acc_pp": 80.132,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.914,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 81.944,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 81.944,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "greedy_ig": {
+          "acc_pp": 82.911,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 81.944,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 77.599,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.544,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 80.501,
+          "fb": 0.002,
+          "trig": 1.0,
+          "mean_q": 2.963,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 78.09,
+          "fb": 0.093,
+          "trig": 1.0,
+          "mean_q": 2.979,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 75.925,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.001,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 99.109,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.408,
+          "mean_cost": 2.995
+        },
+        "ceiling_native": {
+          "acc_pp": 80.27,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 85.245,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 11.869,
+          "mean_cost": 14.869
+        },
+        "abl_no_posterior": {
+          "acc_pp": 80.132,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.914,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 80.286,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.961,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 79.656,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.078,
+          "mean_cost": 1.08
+        },
+        "abl_no_fallback": {
+          "acc_pp": 80.286,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.961,
+          "mean_cost": 3.0
+        }
+      },
+      "C_missing_high": {
+        "outbound": {
+          "acc_pp": 79.886,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 75.679,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.794,
+          "mean_cost": 1.794
+        },
+        "local": {
+          "acc_pp": 79.902,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 75.664,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 77.768,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.948,
+          "mean_cost": 2.948
+        },
+        "greedy_ig": {
+          "acc_pp": 76.401,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 75.772,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 77.522,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 79.733,
+          "fb": 0.002,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 77.875,
+          "fb": 0.081,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 75.925,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 96.76,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.953,
+          "mean_cost": 2.953
+        },
+        "ceiling_native": {
+          "acc_pp": 79.871,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 85.245,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 11.869,
+          "mean_cost": 11.869
+        },
+        "abl_no_posterior": {
+          "acc_pp": 79.902,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 79.886,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 79.334,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.565,
+          "mean_cost": 1.565
+        },
+        "abl_no_fallback": {
+          "acc_pp": 79.886,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        }
+      },
+      "C_untrusted_noisy": {
+        "outbound": {
+          "acc_pp": 79.625,
+          "fb": 0.354,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 73.223,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.291,
+          "mean_cost": 1.291
+        },
+        "local": {
+          "acc_pp": 73.33,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 73.96,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 75.511,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.946,
+          "mean_cost": 2.946
+        },
+        "greedy_ig": {
+          "acc_pp": 73.238,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 74.543,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 74.037,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 79.625,
+          "fb": 0.494,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 73.868,
+          "fb": 0.247,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 75.925,
+          "fb": 0.975,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 95.532,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.945,
+          "mean_cost": 2.945
+        },
+        "ceiling_native": {
+          "acc_pp": 79.41,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 85.245,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 11.869,
+          "mean_cost": 11.869
+        },
+        "abl_no_posterior": {
+          "acc_pp": 79.042,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 73.192,
+          "fb": 0.998,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 79.027,
+          "fb": 0.231,
+          "trig": 1.0,
+          "mean_q": 1.371,
+          "mean_cost": 1.371
+        },
+        "abl_no_fallback": {
+          "acc_pp": 79.472,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        }
+      },
+      "C_compound_shift": {
+        "outbound": {
+          "acc_pp": 79.395,
+          "fb": 0.301,
+          "trig": 1.0,
+          "mean_q": 2.97,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 74.896,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 1.655,
+          "mean_cost": 2.655
+        },
+        "local": {
+          "acc_pp": 72.501,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.823,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 74.896,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 77.031,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.512,
+          "mean_cost": 2.993
+        },
+        "greedy_ig": {
+          "acc_pp": 74.39,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 74.896,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 74.528,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.544,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 79.303,
+          "fb": 0.445,
+          "trig": 1.0,
+          "mean_q": 2.969,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 74.19,
+          "fb": 0.239,
+          "trig": 1.0,
+          "mean_q": 2.949,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 75.925,
+          "fb": 0.801,
+          "trig": 1.0,
+          "mean_q": 2.001,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 92.077,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.599,
+          "mean_cost": 2.843
+        },
+        "ceiling_native": {
+          "acc_pp": 79.441,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 85.245,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 11.869,
+          "mean_cost": 14.869
+        },
+        "abl_no_posterior": {
+          "acc_pp": 78.305,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.934,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 72.593,
+          "fb": 0.998,
+          "trig": 1.0,
+          "mean_q": 2.899,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 79.134,
+          "fb": 0.299,
+          "trig": 1.0,
+          "mean_q": 1.756,
+          "mean_cost": 1.759
+        },
+        "abl_no_fallback": {
+          "acc_pp": 79.41,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.97,
+          "mean_cost": 3.0
+        }
+      }
+    },
+    "heart_disease": {
+      "C_nominal": {
+        "outbound": {
+          "acc_pp": 65.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 2.0
+        },
+        "local": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 62.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "greedy_ig": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 52.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 39.0,
+          "fb": 0.06,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 52.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 59.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 100.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.955,
+          "mean_cost": 2.955
+        },
+        "ceiling_native": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 69.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 9.51,
+          "mean_cost": 9.51
+        },
+        "abl_no_posterior": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 65.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 64.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.975,
+          "mean_cost": 2.975
+        },
+        "abl_no_fallback": {
+          "acc_pp": 65.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        }
+      },
+      "C_cost_skewed": {
+        "outbound": {
+          "acc_pp": 61.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.82,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 67.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "local": {
+          "acc_pp": 67.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 67.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 67.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "greedy_ig": {
+          "acc_pp": 67.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 59.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 55.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.59,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 61.0,
+          "fb": 0.06,
+          "trig": 1.0,
+          "mean_q": 2.8,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 62.5,
+          "fb": 0.485,
+          "trig": 1.0,
+          "mean_q": 2.875,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 58.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.955,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 100.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.8,
+          "mean_cost": 2.985
+        },
+        "ceiling_native": {
+          "acc_pp": 67.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 69.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 9.51,
+          "mean_cost": 10.69
+        },
+        "abl_no_posterior": {
+          "acc_pp": 67.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 61.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.82,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 61.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.505,
+          "mean_cost": 2.645
+        },
+        "abl_no_fallback": {
+          "acc_pp": 61.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.82,
+          "mean_cost": 3.0
+        }
+      },
+      "C_missing_high": {
+        "outbound": {
+          "acc_pp": 54.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 27.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 2.0
+        },
+        "local": {
+          "acc_pp": 27.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 27.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 64.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "greedy_ig": {
+          "acc_pp": 27.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 25.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 50.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 36.5,
+          "fb": 0.06,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 35.0,
+          "fb": 0.595,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 51.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 99.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.78,
+          "mean_cost": 2.78
+        },
+        "ceiling_native": {
+          "acc_pp": 65.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 69.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 9.51,
+          "mean_cost": 9.51
+        },
+        "abl_no_posterior": {
+          "acc_pp": 27.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 54.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 51.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.935,
+          "mean_cost": 2.935
+        },
+        "abl_no_fallback": {
+          "acc_pp": 54.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        }
+      },
+      "C_untrusted_noisy": {
+        "outbound": {
+          "acc_pp": 30.0,
+          "fb": 0.905,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 45.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 2.0
+        },
+        "local": {
+          "acc_pp": 47.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 44.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 66.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "greedy_ig": {
+          "acc_pp": 44.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 42.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 57.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 27.0,
+          "fb": 0.99,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 37.0,
+          "fb": 0.915,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 51.0,
+          "fb": 0.935,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 99.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.765,
+          "mean_cost": 2.765
+        },
+        "ceiling_native": {
+          "acc_pp": 69.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 69.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 9.51,
+          "mean_cost": 9.51
+        },
+        "abl_no_posterior": {
+          "acc_pp": 42.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 46.0,
+          "fb": 0.935,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 29.5,
+          "fb": 0.9,
+          "trig": 1.0,
+          "mean_q": 2.98,
+          "mean_cost": 2.98
+        },
+        "abl_no_fallback": {
+          "acc_pp": 63.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        }
+      },
+      "C_compound_shift": {
+        "outbound": {
+          "acc_pp": 65.0,
+          "fb": 0.465,
+          "trig": 1.0,
+          "mean_q": 2.93,
+          "mean_cost": 3.0
+        },
+        "guarded": {
+          "acc_pp": 45.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "local": {
+          "acc_pp": 47.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "mapper": {
+          "acc_pp": 45.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "mapper_recovery": {
+          "acc_pp": 66.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.98,
+          "mean_cost": 3.0
+        },
+        "greedy_ig": {
+          "acc_pp": 45.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "byte_matched_conv": {
+          "acc_pp": 54.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "random": {
+          "acc_pp": 54.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.59,
+          "mean_cost": 3.0
+        },
+        "shuffled_posterior": {
+          "acc_pp": 66.0,
+          "fb": 0.505,
+          "trig": 1.0,
+          "mean_q": 2.92,
+          "mean_cost": 3.0
+        },
+        "shuffled_typing": {
+          "acc_pp": 50.5,
+          "fb": 0.885,
+          "trig": 1.0,
+          "mean_q": 2.78,
+          "mean_cost": 3.0
+        },
+        "shuffled_labels": {
+          "acc_pp": 52.0,
+          "fb": 0.875,
+          "trig": 1.0,
+          "mean_q": 2.955,
+          "mean_cost": 3.0
+        },
+        "ceiling_hindsight": {
+          "acc_pp": 98.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.64,
+          "mean_cost": 2.66
+        },
+        "ceiling_native": {
+          "acc_pp": 51.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 3.0,
+          "mean_cost": 3.0
+        },
+        "ceiling_full_info": {
+          "acc_pp": 69.0,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 9.51,
+          "mean_cost": 10.69
+        },
+        "abl_no_posterior": {
+          "acc_pp": 45.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.0,
+          "mean_cost": 3.0
+        },
+        "abl_no_trust": {
+          "acc_pp": 51.0,
+          "fb": 0.92,
+          "trig": 1.0,
+          "mean_q": 2.6,
+          "mean_cost": 3.0
+        },
+        "abl_no_coverage": {
+          "acc_pp": 67.0,
+          "fb": 0.545,
+          "trig": 1.0,
+          "mean_q": 2.855,
+          "mean_cost": 2.915
+        },
+        "abl_no_fallback": {
+          "acc_pp": 59.5,
+          "fb": 0.0,
+          "trig": 1.0,
+          "mean_q": 2.62,
+          "mean_cost": 3.0
+        }
+      }
+    }
+  }
+}
