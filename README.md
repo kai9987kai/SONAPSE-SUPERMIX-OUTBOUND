@@ -110,3 +110,28 @@ python verifier/verify_verdict.py
 # Full CPU replication (< 30 min)
 python scripts/replicate.py
 ```
+
+---
+
+## Follow-Up Experiment (v2): Dropout-LR `OUTBOUND v2` on Fresh Real Shifted Datasets
+
+**v2 Verdict: `V2_NEGATIVE_RESULT`** (tagged `v2-verdict-v1.0`, commit `d298e5b`; full report in [`v2/VERDICT_v2.md`](v2/VERDICT_v2.md), negative log in [`v2/NEGATIVE_LEDGER_v2.md`](v2/NEGATIVE_LEDGER_v2.md), registry in [`v2/results/registry_v2.json`](v2/results/registry_v2.json)). All v1 sealed artifacts remain untouched.
+
+- **Datasets (zero overlap with v1):**
+  - **Primary:** UCI Online Shoppers Purchasing Intention (ID 468, DOI `10.24432/C5F88Q`, CC BY 4.0) — chronological monthly split (`train = Feb–Jul`, `N=6,175`; `val = Aug–Oct`, `N=1,430`; `sealed_test = Nov–Dec`, `N=4,725`, `pos=20.66%`).
+  - **Secondary:** UCI Wine Quality (ID 186, DOI `10.24432/C56S3T`, CC BY 4.0) — cross-cultivar split (`train/val = white`, `sealed_test = red`, `N=1,599`, `pos=53.47%`).
+  - *(Note: UCI Bank Marketing ID 222 chronological split failed Gate #4 on validation with `0.00 pp` opportunity gap and was replaced prior to sealed opening via [`v2/PREREGISTRATION_AMENDMENT_v2.1.md`](v2/PREREGISTRATION_AMENDMENT_v2.1.md).)*
+- **Results (`outbound_v2`, `476 B` on Online Shoppers, `409 B` on Wine Quality):**
+  - On Online Shoppers `Nov–Dec` (`B=3`, macro-mean across 5 shifted regimes): **`+5.20 pp` vs `dropout_lr_mapper`** (95% CI `[+4.95, +5.45]`), **`+4.38 pp` vs `greedy_ig`** (CI `[+4.13, +4.64]`), `+0.52 pp` vs `dropout_lr_mapper_recovery` (`80.85%`), **but `−0.91 pp`** (CI `[−1.05, −0.76]`) vs per-regime best control (`greedy_ig` won `C_missing_high` and `C_untrusted_reliable`).
+  - **`V2-H2` falsified:** `shuffled_posterior` (`81.35%`, `bal=57.82%`) did not collapse (`−0.02 pp`, `99.5%` retained); `shuffled_labels` (`79.34%`, `bal=50.0%`) retained `53.7%` above `greedy_ig` due to the `79.34%` majority baseline; only `shuffled_typing` collapsed (`78.43%`, `−2.94 pp`).
+  - **Wine Quality (`white → red`):** static `217 B` `dropout_lr_conv_impact` (`61.86%`, `bal=61.03%`), `dropout_lr_mapper` (`61.12%`), `greedy_ig` (`60.48%`), and `shuffled_posterior` (`58.30%`) all beat `outbound_v2` (`57.42%`, `bal=55.29%`).
+  - **`V2-H3` ceiling-validity failed** (`58` violations: source-trained unmasked full-feature LR was beaten by 3-feature controls under real distribution shift). Byte and budget caps: `0` violations.
+- **v2 stdlib verifier:** `python v2/verifier/verify_v2.py` → `PASS` (`320` runs, `2,021,376` sealed per-case records, `8` SHA-256 manifest hashes, `errors: []`).
+
+## Clean-Clone Bit-for-Bit Replication Proof (Same Host)
+
+Both campaigns were replicated from a fresh `git clone --depth 1` in an isolated scratch directory with fresh UCI archive downloads:
+
+- **v1 (`python scripts/replicate.py`):** `exit=0`, `1,138.6 s` (`18.98 min < 30 min`), stdlib verifier `PASS` (`7,666,668` cases), decompressed `results/sealed/per_case_records.csv.gz` SHA-256 **exact match** (`d7c8dd29832ccb21...`), `registry.json` run tuples **exact match** (`576/576`).
+- **v2 (`download_v2_datasets.py` + `run_sealed_v2.py --replicate` + `verify_v2.py`):** `exit=0`, `329.45 s` (`5.49 min`), stdlib verifier `PASS` (`2,021,376` cases), decompressed `v2/results/sealed/per_case_records.csv.gz` SHA-256 **exact match** (`2784ca98d41c710a...`), `registry_v2.json` run tuples **exact match** (`320/320`).
+- *(Cross-OS and independent third-party replication remain external work.)*
